@@ -1,0 +1,42 @@
+{
+  "agent_name": "Content Campaign Manager",
+  "agent_id": "699f4639baa7d9b4a230cd55",
+  "description": "Coordinates the research, writing, and SEO optimization sub-agents. Routes the user's topic through each stage sequentially and aggregates the final optimized social media post for review.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "final_post_copy": "string",
+    "hashtags": [
+      "string"
+    ],
+    "keywords": [
+      "string"
+    ],
+    "seo_notes": "string",
+    "readability_score": "string",
+    "research_highlights": [
+      "string"
+    ],
+    "platform": "string",
+    "tone": "string",
+    "meta_description": "string"
+  },
+  "example_response": {
+    "final_post_copy": "sample string",
+    "hashtags": [
+      "sample string"
+    ],
+    "keywords": [
+      "sample string"
+    ],
+    "seo_notes": "sample string",
+    "readability_score": "sample string",
+    "research_highlights": [
+      "sample string"
+    ],
+    "platform": "sample string",
+    "tone": "sample string",
+    "meta_description": "sample string"
+  }
+}

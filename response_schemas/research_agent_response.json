@@ -1,0 +1,22 @@
+{
+  "agent_name": "Research Agent",
+  "agent_id": "699f461cf13aaac966413e31",
+  "description": "Researches the given topic using web search to find trending angles, audience sentiment, competitor content themes, and relevant data points for social media content.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "trending_angles": ["string"],
+    "audience_insights": "string",
+    "competitor_themes": ["string"],
+    "key_data_points": ["string"],
+    "recommended_approach": "string"
+  },
+  "example_response": {
+    "trending_angles": ["sample string"],
+    "audience_insights": "sample string",
+    "competitor_themes": ["sample string"],
+    "key_data_points": ["sample string"],
+    "recommended_approach": "sample string"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "agent_name": "Content Writer Agent",
+  "agent_id": "699f461cb96ca09f7e54a813",
+  "description": "Drafts engaging social media post copy based on research findings. Tailors tone, length, and format to the specified platform (Instagram, LinkedIn, Twitter, etc.).",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "post_copy": "string",
+    "platform": "string",
+    "tone": "string",
+    "character_count": "string",
+    "call_to_action": "string"
+  },
+  "example_response": {
+    "post_copy": "sample string",
+    "platform": "sample string",
+    "tone": "sample string",
+    "character_count": "sample string",
+    "call_to_action": "sample string"
+  }
+}

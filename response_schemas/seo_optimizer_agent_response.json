@@ -1,0 +1,24 @@
+{
+  "agent_name": "SEO Optimizer Agent",
+  "agent_id": "699f461dadf5e5d124afc0af",
+  "description": "Refines the drafted content with relevant keywords, optimized hashtags, meta descriptions, and search-friendly phrasing while maintaining natural readability.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "optimized_copy": "string",
+    "hashtags": ["string"],
+    "keywords": ["string"],
+    "readability_score": "string",
+    "seo_notes": "string",
+    "meta_description": "string"
+  },
+  "example_response": {
+    "optimized_copy": "sample string",
+    "hashtags": ["sample string"],
+    "keywords": ["sample string"],
+    "readability_score": "sample string",
+    "seo_notes": "sample string",
+    "meta_description": "sample string"
+  }
+}

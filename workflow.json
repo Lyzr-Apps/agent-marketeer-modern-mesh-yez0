@@ -1,0 +1,81 @@
+{
+  "workflow": {
+    "nodes": [
+      {
+        "id": "input_node",
+        "type": "Input",
+        "label": "User Topic & Preferences",
+        "nodeCategory": "input"
+      },
+      {
+        "id": "content_campaign_manager",
+        "type": "Agent",
+        "label": "Content Campaign Manager",
+        "nodeCategory": "agent",
+        "agent_id": "699f4639baa7d9b4a230cd55",
+        "provider": "openai",
+        "model": "gpt-5.1",
+        "agent_type": "manager"
+      },
+      {
+        "id": "research_agent",
+        "type": "Agent",
+        "label": "Research Agent",
+        "nodeCategory": "agent",
+        "agent_id": "699f461cf13aaac966413e31",
+        "provider": "perplexity",
+        "model": "sonar-pro",
+        "agent_type": "sub-agent"
+      },
+      {
+        "id": "content_writer_agent",
+        "type": "Agent",
+        "label": "Content Writer Agent",
+        "nodeCategory": "agent",
+        "agent_id": "699f461cb96ca09f7e54a813",
+        "provider": "openai",
+        "model": "gpt-5.2",
+        "agent_type": "sub-agent"
+      },
+      {
+        "id": "seo_optimizer_agent",
+        "type": "Agent",
+        "label": "SEO Optimizer Agent",
+        "nodeCategory": "agent",
+        "agent_id": "699f461dadf5e5d124afc0af",
+        "provider": "openai",
+        "model": "gpt-5.2",
+        "agent_type": "sub-agent"
+      },
+      {
+        "id": "graphic_designer_agent",
+        "type": "Agent",
+        "label": "Graphic Designer Agent",
+        "nodeCategory": "agent",
+        "agent_id": "699f463a97aee2203700936b",
+        "provider": "google",
+        "model": "gemini-2.5-pro",
+        "agent_type": "independent",
+        "has_image_output": true
+      },
+      {
+        "id": "output_node",
+        "type": "Output",
+        "label": "Final Content & Graphics",
+        "nodeCategory": "end"
+      }
+    ],
+    "edges": [
+      { "source": "input_node", "target": "content_campaign_manager" },
+      { "source": "content_campaign_manager", "target": "research_agent" },
+      { "source": "content_campaign_manager", "target": "content_writer_agent" },
+      { "source": "content_campaign_manager", "target": "seo_optimizer_agent" },
+      { "source": "content_campaign_manager", "target": "graphic_designer_agent" },
+      { "source": "content_campaign_manager", "target": "output_node" },
+      { "source": "research_agent", "target": "output_node" },
+      { "source": "content_writer_agent", "target": "output_node" },
+      { "source": "seo_optimizer_agent", "target": "output_node" },
+      { "source": "graphic_designer_agent", "target": "output_node" }
+    ]
+  }
+}
